@@ -1,6 +1,6 @@
 import requests
 
-candidate = [{"gender": "M",
+candidate = [{"gender": 'M',
   "ssc_p": 41.0,
   "ssc_b": 'Central',
   "hsc_p": 38.66,
